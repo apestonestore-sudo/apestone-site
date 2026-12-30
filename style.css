@@ -266,3 +266,14 @@ footer .copyright { margin-top: 12px; }
 
 .policy p, .policy li { color: var(--text-dim); font-size: 0.95rem; }
 .policy .updated { color: var(--text-dim); font-size: 0.85rem; margin-bottom: 32px; }
+
+/* Media section */
+.section-lead {
+  color: var(--text-dim);
+  max-width: 720px;
+  margin: -12px auto 28px;
+  text-align: center;
+  font-size: 0.95rem;
+}
+.business-card h3 a { color: var(--gold-soft); }
+.game-card p { color: var(--text-dim); font-size: 0.92rem; }
